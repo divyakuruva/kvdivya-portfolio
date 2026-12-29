@@ -9,6 +9,7 @@ export const projects = [
     demoUrl: '',
     icon: 'chat',
   },
+
   {
     name: 'InfluenceIQ: Influencer Scoring & Brand Collaboration Manager',
     description:
@@ -25,7 +26,7 @@ export const projects = [
     ],
     technologyNote:
       'Salesforce Lightning Experience | 90% Overall Apex Code Coverage',
-    githubUrl: '',
+    githubUrl: 'https://github.com/divyakuruva/Salesforce-Real-Time-Project.git',
     demoUrl: '',
     icon: 'briefcase',
   },
