@@ -18,4 +18,15 @@ export const certificates = [
     ],
     certificateUrl: '',
   },
+  {
+    name: 'Salesforce Platform Developer',
+    organization: 'NASSCOM · IT-ITeS SSC',
+    completion: 'December 23, 2026',
+    practicalAreas: [
+      'Gold Category',
+      'Assessment Score: 97%',
+      'Salesforce Platform Development',
+    ],
+    certificateUrl: '/certificates/NASSCOM-Salesforce-Platform-Developer.pdf',
+  },
 ]
