@@ -27,6 +27,6 @@ export const certificates = [
       'Assessment Score: 97%',
       'Salesforce Platform Development',
     ],
-    certificateUrl: '/NASSCOM-Salesforce-Platform-Developer.pdf',
+    certificateUrl: `${import.meta.env.BASE_URL}NASSCOM-Salesforce-Platform-Developer.pdf`,
   },
 ]
